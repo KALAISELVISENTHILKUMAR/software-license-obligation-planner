@@ -1,0 +1,13 @@
+{
+  "artifacts": [
+    {"id":"demo-web","components":[
+      {"id":"example-view","terms":"DEMO-ATTRIBUTION OR (DEMO-SOURCE AND DEMO-CHANGES)",
+       "evidence":{"attribution":"notice-view-v1"}},
+      {"id":"example-theme","terms":"(DEMO-ATTRIBUTION AND DEMO-CHANGES) OR DEMO-RESTRICTED",
+       "evidence":{"attribution":"notice-theme-v1","change-summary":"changes-theme-v1"}}
+    ]},
+    {"id":"demo-worker","components":[
+      {"id":"example-queue","terms":"DEMO-SOURCE","evidence":{"source-location":"source-index-queue-v1"}}
+    ]}
+  ]
+}

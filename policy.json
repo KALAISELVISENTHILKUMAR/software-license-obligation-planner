@@ -1,0 +1,8 @@
+{
+  "terms": {
+    "DEMO-ATTRIBUTION":{"allowed":true,"obligations":{"include-notice":["attribution"]}},
+    "DEMO-SOURCE":{"allowed":true,"obligations":{"supply-source-index":["source-location"]}},
+    "DEMO-CHANGES":{"allowed":true,"obligations":{"include-notice":["change-summary"]}},
+    "DEMO-RESTRICTED":{"allowed":false,"obligations":{}}
+  }
+}
