@@ -26,7 +26,7 @@ Point to the OR branch on `example-view`: the attribution alternative already ha
 
 ## Scope
 
-All terms, artifacts, inventories and evidence IDs are fictional. This is **not** an SPDX expression parser, actual license interpretation, compliance certification, or legal advice. It cannot verify the referenced evidence contents, substitute for human review, compare versions, fetch source or approve a release. AI-assisted portfolio code, tested locally against synthetic fixtures only.
+All terms, artifacts, inventories and evidence IDs are fictional. This is **not** an SPDX expression parser, actual license interpretation, compliance certification, or legal advice. It cannot verify the referenced evidence contents, substitute for human review, compare versions, fetch source or approve a release. AI-assisted portfolio code, tested against synthetic fixtures only.
 
 ### Streaming CI mode (Linux/macOS or WSL)
 
@@ -42,3 +42,7 @@ The runner's trusted policy is loaded once; CI may stream a fresh component inve
 
 Run `python3 -m unittest -v test_ci_gate` to exercise the CLI with a real producer
 that writes and flushes each request before EOF. Baseline one-shot commands are unchanged.
+
+### Hosted verification
+
+[GitHub Actions run 50228557524](https://github.com/KALAISELVISENTHILKUMAR/software-license-obligation-planner/actions/runs/50228557524) ran the planner and JSON Lines gate on a GitHub-hosted Linux runner. It checks ready and missing-evidence decisions before EOF, and rejects malformed evidence requests. This is event-driven repository CI, not an always-on service or an assessment of legal compliance. Only fictional repository inputs are included in this workflow.
